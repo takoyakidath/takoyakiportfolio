@@ -13,6 +13,10 @@ const career = [
   { date: "2026年2月", text: "学内プログラミングコンテスト 優秀賞受賞" },
   { date: "2026年4月", text: "ニコニコ超会議の磁石祭 ものづくり発表会MC" },
   { date: "2026年4月～", text: "学校法人角川ドワンゴ学園N高等学校在学中" },
+  {
+    date: "2026年12月",
+    text: "ZEN Study 動く Web ページコンテスト 2026夏 優秀賞受賞",
+  },
 ];
 
 export function CareerSection() {
