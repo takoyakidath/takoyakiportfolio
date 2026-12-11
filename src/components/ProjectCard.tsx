@@ -7,7 +7,7 @@ interface ProjectCardProps {
   image: string;
   imageAlt: string;
   tags: string[];
-  githubUrl: string;
+  githubUrl?: string;
   demoUrl?: string;
 }
 
@@ -48,13 +48,15 @@ export function ProjectCard({
         ))}
       </div>
       <div className="flex gap-3 sm:gap-4 justify-center">
-        <a
-          href={githubUrl}
-          className="flex items-center gap-1.5 sm:gap-2 text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 transition-colors"
-        >
-          <Github size={18} className="sm:w-5 sm:h-5" />
-          <span className="text-xs sm:text-sm">GitHub</span>
-        </a>
+        {githubUrl && (
+          <a
+            href={githubUrl}
+            className="flex items-center gap-1.5 sm:gap-2 text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 transition-colors"
+          >
+            <Github size={18} className="sm:w-5 sm:h-5" />
+            <span className="text-xs sm:text-sm">GitHub</span>
+          </a>
+        )}
         {demoUrl && (
           <a
             href={demoUrl}
