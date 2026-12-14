@@ -13,10 +13,16 @@ const career = [
   { date: "2026年2月", text: "学内プログラミングコンテスト 優秀賞受賞" },
   { date: "2026年4月", text: "ニコニコ超会議の磁石祭 ものづくり発表会MC" },
   { date: "2026年4月～", text: "学校法人角川ドワンゴ学園N高等学校在学中" },
+  { date: "2026年7月", text: "SOZOWフェス Yokohama 2026 Summer 運営" },
+  { date: "2026年8月", text: "NEXY SUMMIT 2026 運営" },
+  { date: "2026年11月～", text: "学生団体Linkに所属" },
+  { date: "2026年11月～", text: "学生団体Belongに所属" },
   {
     date: "2026年12月",
     text: "ZEN Study 動く Web ページコンテスト 2026夏 優秀賞受賞",
   },
+  { date: "2027年2月", text: "千葉県の地域ボランティア団体 イベント総括（予定）" },
+  { date: "2027年2月", text: "音楽ライブ 運営（予定）" },
 ];
 
 export function CareerSection() {
